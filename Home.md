@@ -1,1 +1,1 @@
-Welcome to the Lam2 wiki!
+Lam2は2019年に誕生する予定の新しい文化祭作品の展示アプリです。
